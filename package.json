@@ -55,7 +55,7 @@
   "dependencies": {
     "@anthropic-ai/claude-agent-sdk": "0.2.141",
     "commander": "14.0.3",
-    "zod": "4.4.3"
+    "zod": "4.6.7"
   },
   "overrides": {
     "@anthropic-ai/claude-agent-sdk": "0.2.141"
